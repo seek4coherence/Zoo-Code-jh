@@ -71,7 +71,7 @@ export class DiscordBot {
 		if (!this.config.botToken) {
 			this.outputChannel.appendLine(
 				"[DiscordBot] Discord bot token not configured. " +
-					"Set zooCode.remoteAccess.discord.botToken in settings.",
+					"Set zoo-code.remoteAccess.discord.botToken in settings.",
 			)
 			return
 		}
@@ -79,7 +79,7 @@ export class DiscordBot {
 		if (!this.config.authorizedUserId) {
 			this.outputChannel.appendLine(
 				"[DiscordBot] Authorized user ID not configured. " +
-					"Set zooCode.remoteAccess.discord.authorizedUserId in settings.",
+					"Set zoo-code.remoteAccess.discord.authorizedUserId in settings.",
 			)
 			return
 		}

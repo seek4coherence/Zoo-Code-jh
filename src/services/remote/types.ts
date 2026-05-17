@@ -108,7 +108,7 @@ export const DEFAULT_REMOTE_ACCESS_CONFIG: RemoteAccessConfig = {
 /**
  * VS Code configuration keys for remote access settings.
  */
-export const CONFIG_SECTION = "zooCode.remoteAccess"
+export const CONFIG_SECTION = "zoo-code.remoteAccess"
 export const CONFIG_KEYS = {
 	webuiEnabled: `${CONFIG_SECTION}.webui.enabled`,
 	webuiPort: `${CONFIG_SECTION}.webui.port`,

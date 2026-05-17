@@ -97,7 +97,7 @@ export class RemoteWebServer {
 				if (this.config.allowRemote && !this.config.password) {
 					this.outputChannel.appendLine(
 						"[RemoteWebServer] WARNING: Remote access enabled without password! " +
-							"Set zooCode.remoteAccess.webui.password to secure your instance.",
+							"Set zoo-code.remoteAccess.webui.password to secure your instance.",
 					)
 				}
 
@@ -108,7 +108,7 @@ export class RemoteWebServer {
 				if (err.code === "EADDRINUSE") {
 					this.outputChannel.appendLine(
 						`[RemoteWebServer] Port ${this.config.port} is in use. ` +
-							"Change zooCode.remoteAccess.webui.port to a different port.",
+							"Change zoo-code.remoteAccess.webui.port to a different port.",
 					)
 				}
 				reject(err)

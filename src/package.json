@@ -416,39 +416,39 @@
 					"markdownDescription": "%settings.debugProxy.tlsInsecure.description%"
 				}
 			},
-			"zooCode.remoteAccess.webui.enabled": {
+			"zoo-code.remoteAccess.webui.enabled": {
 				"type": "boolean",
 				"default": false,
 				"description": "Enable the standalone WebUI server for remote browser access to Zoo Code."
 			},
-			"zooCode.remoteAccess.webui.port": {
+			"zoo-code.remoteAccess.webui.port": {
 				"type": "number",
 				"default": 3000,
 				"minimum": 1024,
 				"maximum": 65535,
 				"description": "Port for the WebUI server."
 			},
-			"zooCode.remoteAccess.webui.allowRemote": {
+			"zoo-code.remoteAccess.webui.allowRemote": {
 				"type": "boolean",
 				"default": false,
 				"description": "Allow remote (non-localhost) connections to the WebUI. When enabled, set a password for security."
 			},
-			"zooCode.remoteAccess.webui.password": {
+			"zoo-code.remoteAccess.webui.password": {
 				"type": "string",
 				"default": "",
 				"description": "Password for remote WebUI access. Required when allowRemote is enabled."
 			},
-			"zooCode.remoteAccess.discord.enabled": {
+			"zoo-code.remoteAccess.discord.enabled": {
 				"type": "boolean",
 				"default": false,
 				"description": "Enable Discord bot integration for remote agent interaction via DMs."
 			},
-			"zooCode.remoteAccess.discord.botToken": {
+			"zoo-code.remoteAccess.discord.botToken": {
 				"type": "string",
 				"default": "",
 				"description": "Discord bot token from the Discord Developer Portal."
 			},
-			"zooCode.remoteAccess.discord.authorizedUserId": {
+			"zoo-code.remoteAccess.discord.authorizedUserId": {
 				"type": "string",
 				"default": "",
 				"description": "Discord user ID authorized to interact with the bot via DM."
