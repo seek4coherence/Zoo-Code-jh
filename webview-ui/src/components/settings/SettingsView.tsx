@@ -29,6 +29,7 @@ import {
 	ArrowLeft,
 	GitCommitVertical,
 	GraduationCap,
+	Wifi,
 } from "lucide-react"
 
 import {
@@ -83,6 +84,7 @@ import McpView from "../mcp/McpView"
 import { WorktreesView } from "../worktrees/WorktreesView"
 import { SettingsSearch } from "./SettingsSearch"
 import { useSearchIndexRegistry, SearchIndexProvider } from "./useSettingsSearch"
+import { RemoteAccessSettings } from "./RemoteAccessSettings"
 
 export const settingsTabsContainer = "flex flex-1 overflow-hidden [&.narrow_.tab-label]:hidden"
 export const settingsTabList =
@@ -109,6 +111,7 @@ export const sectionNames = [
 	"worktrees",
 	"prompts",
 	"ui",
+	"remoteAccess",
 	"experimental",
 	"language",
 	"about",
@@ -521,6 +524,7 @@ const SettingsView = forwardRef<SettingsViewRef, SettingsViewProps>(({ onDone, t
 			{ id: "prompts", icon: MessageSquare },
 			{ id: "worktrees", icon: GitBranch },
 			{ id: "ui", icon: Glasses },
+			{ id: "remoteAccess", icon: Wifi },
 			{ id: "experimental", icon: FlaskConical },
 			{ id: "language", icon: Globe },
 			{ id: "about", icon: Info },
@@ -895,7 +899,10 @@ const SettingsView = forwardRef<SettingsViewRef, SettingsViewProps>(({ onDone, t
 								setCachedStateField={setCachedStateField}
 							/>
 						)}
-
+	
+						{/* Remote Access Section */}
+						{renderTab === "remoteAccess" && <RemoteAccessSettings />}
+	
 						{/* Experimental Section */}
 						{renderTab === "experimental" && (
 							<ExperimentalSettings
